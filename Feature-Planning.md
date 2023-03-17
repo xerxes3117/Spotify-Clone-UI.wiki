@@ -1,5 +1,3 @@
-Welcome to the spotify_clone wiki!
-
 ## Phase 1
 Feature - Required setups
 1. User registration - React, Node, DB
